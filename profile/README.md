@@ -1,22 +1,27 @@
 # BaseTech
 
-**Infrastructură software & automatizări AI pentru companii**
+**Software la comandă și automatizări AI pentru companii**
 
-[![Website](https://img.shields.io/badge/basetech.ro-FF7000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.basetech.ro)
+[![Website](https://img.shields.io/badge/basetech.ro-FF7000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://basetech.ro)
 
-## Ce construim
-- 🏢 **Sisteme ERP** — aplicații de gestiune la comandă
-- ☁️ **Aplicații SaaS** — produse pe abonament, de la idee la lansare
-- 🤖 **Agenți AI & automatizări** — asistenți și fluxuri automate pentru procese repetitive
-- 📚 **Soluții AI / RAG** — răspunsuri pe baza documentelor tale interne
-- 📈 **Programmatic SEO** — mii de pagini optimizate generate automat
-- 🕸️ **Web scraping & data pipelines** — extragere și monitorizare de date
+## Ce construiesc
+
+- **Sisteme ERP**: aplicații de gestiune la comandă
+- **Aplicații SaaS**: produse pe abonament, de la idee la lansare
+- **Agenți AI și automatizări**: fluxuri automate pentru procese repetitive
+- **Soluții AI / RAG**: răspunsuri din documentele firmei, cu sursa lângă ele
+- **SEO programatic**: pagini generate din date, cu verificări de calitate
+
+Prețurile sunt publice: [basetech.ro/cat-costa](https://basetech.ro/cat-costa)
 
 ## Stack
-`Next.js` · `React` · `TypeScript` · `MongoDB` · `OpenAI / Vercel AI SDK` · `Tailwind`
+
+`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Laravel` · `MongoDB` · `Vercel AI SDK` · `Tailwind`
 
 ## Contact
-🌐 [basetech.ro](https://www.basetech.ro) · ✉️ contact@basetech.ro · 📞 0771 006 756
+
+[basetech.ro](https://basetech.ro) · contact@basetech.ro
 
 ---
-*BaseTech — brand comercial al Code Art Web Solutions S.R.L.*
+
+_BaseTech e brand comercial al Code Art Web Solutions S.R.L._
